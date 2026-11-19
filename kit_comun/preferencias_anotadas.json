@@ -1,0 +1,152 @@
+[
+  {
+    "id": "p01",
+    "teacher_id": 1,
+    "text": "Prefiero no dar clases los viernes.",
+    "expected": [
+      {
+        "type": "avoid_day",
+        "day": 4
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "teacher_id": 2,
+    "text": "El lunes y miércoles no puedo impartir clases.",
+    "expected": [
+      {
+        "type": "avoid_day",
+        "day": 0
+      },
+      {
+        "type": "avoid_day",
+        "day": 2
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "teacher_id": 3,
+    "text": "Por favor evitar la primera hora a las 7:00.",
+    "expected": [
+      {
+        "type": "avoid_early",
+        "day": null
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "teacher_id": 4,
+    "text": "No dar clases muy tarde en la noche.",
+    "expected": [
+      {
+        "type": "avoid_late",
+        "day": null
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "teacher_id": 5,
+    "text": "Como máximo 4 horas diarias de clase.",
+    "expected": [
+      {
+        "type": "max_daily_hours",
+        "value": 4
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "teacher_id": 6,
+    "text": "Prefiero tener mis clases seguidas sin huecos.",
+    "expected": [
+      {
+        "type": "prefer_consecutive",
+        "day": null
+      }
+    ]
+  },
+  {
+    "id": "p07",
+    "teacher_id": 7,
+    "text": "Me gustaría dar clases por la mañana.",
+    "expected": [
+      {
+        "type": "prefer_time_range",
+        "day": null,
+        "hour_start": 0,
+        "hour_end": 7
+      }
+    ]
+  },
+  {
+    "id": "p08",
+    "teacher_id": 8,
+    "text": "No puedo dar clases en la tarde los martes.",
+    "expected": [
+      {
+        "type": "avoid_time_range",
+        "day": 1,
+        "hour_start": 9,
+        "hour_end": 12
+      }
+    ]
+  },
+  {
+    "id": "p09",
+    "teacher_id": 9,
+    "text": "Prefiero concentrar mis clases el jueves.",
+    "expected": [
+      {
+        "type": "prefer_day",
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "teacher_id": 10,
+    "text": "No puedo los viernes; máximo 3 clases al día.",
+    "expected": [
+      {
+        "type": "avoid_day",
+        "day": 4
+      },
+      {
+        "type": "max_daily_hours",
+        "value": 3
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "teacher_id": 11,
+    "text": "Prefiero dar clases de 9 a 14 horas.",
+    "expected": [
+      {
+        "type": "prefer_time_range",
+        "day": null,
+        "hour_start": 2,
+        "hour_end": 7
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "teacher_id": 12,
+    "text": "Evitar las últimas horas los viernes y además prefiero bloques consecutivos.",
+    "expected": [
+      {
+        "type": "avoid_late",
+        "day": 4
+      },
+      {
+        "type": "prefer_consecutive",
+        "day": null
+      }
+    ]
+  }
+]

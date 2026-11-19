@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "instance_id": "I1_itc2007_sample",
+    "program": "ITC-2007",
+    "days": [
+      "Lunes",
+      "Martes",
+      "Miércoles",
+      "Jueves",
+      "Viernes"
+    ],
+    "time_slots": [
+      "Bloque 1",
+      "Bloque 2",
+      "Bloque 3",
+      "Bloque 4",
+      "Bloque 5",
+      "Bloque 6"
+    ],
+    "break_hours": [],
+    "anonymized": true
+  },
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Docente_t01",
+      "unavailable_slots": [
+        0,
+        1
+      ],
+      "shared_busy_slots": [],
+      "max_daily_hours": 6
+    },
+    {
+      "id": 2,
+      "name": "Docente_t02",
+      "unavailable_slots": [],
+      "shared_busy_slots": [],
+      "max_daily_hours": 6
+    },
+    {
+      "id": 3,
+      "name": "Docente_t03",
+      "unavailable_slots": [],
+      "shared_busy_slots": [],
+      "max_daily_hours": 6
+    },
+    {
+      "id": 4,
+      "name": "Docente_t04",
+      "unavailable_slots": [],
+      "shared_busy_slots": [],
+      "max_daily_hours": 6
+    },
+    {
+      "id": 5,
+      "name": "Docente_t05",
+      "unavailable_slots": [
+        28,
+        29
+      ],
+      "shared_busy_slots": [],
+      "max_daily_hours": 6
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "name": "rA",
+      "capacity": 35,
+      "room_type": "aula",
+      "equipment": [
+        "pizarron"
+      ],
+      "unavailable_slots": [],
+      "shared_busy_slots": []
+    },
+    {
+      "id": 2,
+      "name": "rB",
+      "capacity": 35,
+      "room_type": "aula",
+      "equipment": [
+        "pizarron"
+      ],
+      "unavailable_slots": [],
+      "shared_busy_slots": []
+    },
+    {
+      "id": 3,
+      "name": "rC",
+      "capacity": 30,
+      "room_type": "aula",
+      "equipment": [
+        "pizarron"
+      ],
+      "unavailable_slots": [],
+      "shared_busy_slots": []
+    },
+    {
+      "id": 4,
+      "name": "rLab",
+      "capacity": 35,
+      "room_type": "laboratorio",
+      "equipment": [
+        "computadoras"
+      ],
+      "unavailable_slots": [],
+      "shared_busy_slots": []
+    }
+  ],
+  "groups": [
+    {
+      "id": 101,
+      "name": "q1",
+      "cuatrimestre": 1,
+      "students": 30,
+      "max_daily_hours": 5
+    },
+    {
+      "id": 102,
+      "name": "q2",
+      "cuatrimestre": 2,
+      "students": 30,
+      "max_daily_hours": 5
+    },
+    {
+      "id": 103,
+      "name": "q3",
+      "cuatrimestre": 3,
+      "students": 30,
+      "max_daily_hours": 5
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "code": "c001",
+      "name": "Curso c001",
+      "cuatrimestre": 1,
+      "group_id": 101,
+      "teacher_id": 1,
+      "weekly_sessions": 4,
+      "students": 30,
+      "required_room_type": "any",
+      "max_sessions_per_day": 2
+    },
+    {
+      "id": 2,
+      "code": "c002",
+      "name": "Curso c002",
+      "cuatrimestre": 1,
+      "group_id": 101,
+      "teacher_id": 2,
+      "weekly_sessions": 3,
+      "students": 30,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 3,
+      "code": "c003",
+      "name": "Curso c003",
+      "cuatrimestre": 1,
+      "group_id": 101,
+      "teacher_id": 3,
+      "weekly_sessions": 4,
+      "students": 28,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 4,
+      "code": "c004",
+      "name": "Curso c004",
+      "cuatrimestre": 1,
+      "group_id": 101,
+      "teacher_id": 4,
+      "weekly_sessions": 3,
+      "students": 28,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 5,
+      "code": "c005",
+      "name": "Curso c005",
+      "cuatrimestre": 2,
+      "group_id": 102,
+      "teacher_id": 1,
+      "weekly_sessions": 3,
+      "students": 32,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 6,
+      "code": "c006",
+      "name": "Curso c006",
+      "cuatrimestre": 2,
+      "group_id": 102,
+      "teacher_id": 5,
+      "weekly_sessions": 4,
+      "students": 32,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 7,
+      "code": "c007",
+      "name": "Curso c007",
+      "cuatrimestre": 3,
+      "group_id": 103,
+      "teacher_id": 2,
+      "weekly_sessions": 3,
+      "students": 25,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 8,
+      "code": "c008",
+      "name": "Curso c008",
+      "cuatrimestre": 3,
+      "group_id": 103,
+      "teacher_id": 3,
+      "weekly_sessions": 3,
+      "students": 25,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 9,
+      "code": "c009",
+      "name": "Curso c009",
+      "cuatrimestre": 3,
+      "group_id": 103,
+      "teacher_id": 4,
+      "weekly_sessions": 3,
+      "students": 25,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    },
+    {
+      "id": 10,
+      "code": "c010",
+      "name": "Curso c010",
+      "cuatrimestre": 3,
+      "group_id": 103,
+      "teacher_id": 5,
+      "weekly_sessions": 3,
+      "students": 30,
+      "required_room_type": "any",
+      "max_sessions_per_day": 1
+    }
+  ],
+  "preferences": []
+}

@@ -1,0 +1,38 @@
+Name: ITC2007_Sample_ITIID
+Courses: 10
+Rooms: 4
+Days: 5
+Periods_per_day: 6
+Curricula: 3
+Constraints: 4
+
+COURSES:
+c001 t01 4 3 30
+c002 t02 3 3 30
+c003 t03 4 4 28
+c004 t04 3 3 28
+c005 t01 3 3 32
+c006 t05 4 4 32
+c007 t02 3 3 25
+c008 t03 3 3 25
+c009 t04 3 3 25
+c010 t05 3 3 30
+
+ROOMS:
+rA 35
+rB 35
+rC 30
+rLab 35
+
+CURRICULA:
+q1 4 c001 c002 c003 c004
+q2 3 c005 c006 c002
+q3 4 c007 c008 c009 c010
+
+UNAVAILABILITY_CONSTRAINTS:
+c001 0 0
+c001 0 1
+c006 4 4
+c006 4 5
+
+END.
